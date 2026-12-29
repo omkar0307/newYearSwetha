@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #4a2e23;
+    color: #6e1d2a;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Font families */
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-hand {
+  font-family: 'Caveat', cursive;
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Rich woven brown linen/fabric desk texture */
+.fabric-bg {
+  background-color: #4c3025;
+  background-image:
+    radial-gradient(ellipse at 50% 45%, rgba(122, 76, 56, 0.42), rgba(34, 18, 12, 0.72)),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 232, 210, 0.032) 0px,
+      rgba(255, 232, 210, 0.032) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(20, 8, 4, 0.08) 0px,
+      rgba(20, 8, 4, 0.08) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
+
+/* Warm cream aged scrapbook paper */
+.paper-cream {
+  background-color: #fbf4e6;
+  background-image:
+    radial-gradient(rgba(138, 88, 62, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(138, 88, 62, 0.035) 1px, transparent 0),
+    linear-gradient(135deg, rgba(255, 252, 245, 0.65), rgba(242, 224, 198, 0.4));
+  background-size: 26px 26px, 19px 19px, 100% 100%;
+  background-position: 0 0, 13px 11px, 0 0;
+}
+
+.paper-dots {
+  background-image:
+    radial-gradient(rgba(148, 92, 100, 0.14) 1px, transparent 1px),
+    linear-gradient(135deg, rgba(255, 252, 245, 0.55), rgba(242, 224, 198, 0.25));
+  background-size: 22px 22px, 100% 100%;
+}
+
+.paper-lines {
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 31px,
+      rgba(176, 128, 120, 0.17) 31px,
+      rgba(176, 128, 120, 0.17) 32px
+    ),
+    linear-gradient(135deg, rgba(255, 252, 245, 0.5), rgba(242, 224, 198, 0.2));
+}
+
+/* Washi tape torn jagged ends */
+.washi-edge {
+  clip-path: polygon(
+    0% 8%, 4% 0%, 96% 0%, 100% 10%,
+    98% 28%, 100% 48%, 97% 70%, 100% 90%,
+    96% 100%, 4% 100%, 0% 90%, 2% 68%, 0% 45%, 3% 24%
+  );
+}
+
+/* Smooth page-flip and fade transitions */
+@keyframes pageFlipNext {
+  0% {
+    opacity: 0;
+    transform: perspective(1600px) rotateY(-12deg) translateX(36px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1600px) rotateY(0deg) translateX(0) scale(1);
+  }
+}
+
+@keyframes pageFlipPrev {
+  0% {
+    opacity: 0;
+    transform: perspective(1600px) rotateY(12deg) translateX(-36px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1600px) rotateY(0deg) translateX(0) scale(1);
+  }
+}
+
+@keyframes pageFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.page-enter-next {
+  animation: pageFlipNext 0.52s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: center left;
+}
+
+.page-enter-prev {
+  animation: pageFlipPrev 0.52s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: center right;
+}
+
+.page-enter-fade {
+  animation: pageFadeIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Gently floating stickers */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(4deg);
+  }
+}
+
+@keyframes floatMid {
+  0%, 100% {
+    transform: translateY(0px) rotate(5deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(-5deg);
+  }
+}
+
+@keyframes floatFast {
+  0%, 100% {
+    transform: translateY(0px) rotate(-4deg) scale(1);
+  }
+  50% {
+    transform: translateY(-12px) rotate(6deg) scale(1.06);
+  }
+}
+
+.sticker-float-slow {
+  animation: floatSlow 6.5s ease-in-out infinite;
+}
+
+.sticker-float-mid {
+  animation: floatMid 5.2s ease-in-out infinite;
+}
+
+.sticker-float-fast {
+  animation: floatFast 4.4s ease-in-out infinite;
+}
+
+/* Cozy thin scrollbars for long letter / lists */
+.cute-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.cute-scroll::-webkit-scrollbar-track {
+  background: rgba(212, 184, 158, 0.25);
+  border-radius: 999px;
+}
+
+.cute-scroll::-webkit-scrollbar-thumb {
+  background: rgba(140, 56, 72, 0.4);
+  border-radius: 999px;
+}
+
+.cute-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(122, 31, 46, 0.65);
+}
+
+/* Portrait phone rotate prompt */
+@media (orientation: portrait) and (max-width: 768px) {
+  .rotate-prompt {
+    display: flex !important;
+  }
+}

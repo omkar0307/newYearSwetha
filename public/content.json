@@ -1,0 +1,306 @@
+{
+  "meta": {
+    "title": "Happy New Year 2027",
+    "targetDate": "2027-01-01T00:00:00",
+    "teaser": "A tiny handmade scrapbook waiting for midnight..."
+  },
+  "screen1": {
+    "eyebrow": "Countdown to Midnight",
+    "heading": "Almost 2027",
+    "teaser": "Every second brings us closer to another cozy chapter together.",
+    "arrivedMessage": "It's 2027! Happy New Year, my favorite person!",
+    "buttonText": "Let's Go!",
+    "otter": {
+      "src": "/images/photo-1-img-1988-xzljx.jpg",
+      "alt": "Cute party otter holding a sparkler",
+      "crop": {
+        "x": 45,
+        "y": 24,
+        "zoom": 1
+      }
+    }
+  },
+  "screen2": {
+    "stripDate": "2026 • MEMORIES",
+    "stripFooter": "saved in my heart",
+    "photos": [
+      {
+        "src": "/images/photo-2-whatsapp-image-202.jpg",
+        "alt": "Cozy morning coffee",
+        "caption": "",
+        "crop": {
+          "x": 47,
+          "y": 66,
+          "zoom": 1
+        }
+      },
+      {
+        "src": "/images/photo-3-whatsapp-image-202.jpg",
+        "alt": "Golden hour sky",
+        "caption": "Omg your eyes",
+        "crop": {
+          "x": 52,
+          "y": 34,
+          "zoom": 1
+        }
+      },
+      {
+        "src": "/images/photo-4-whatsapp-image-202.jpg",
+        "alt": "Midnight sparklers",
+        "caption": "",
+        "crop": {
+          "x": 70,
+          "y": 85,
+          "zoom": 1
+        }
+      }
+    ],
+    "eyebrow": "TO LOVE OF MY LIFE",
+    "heading": "Happy New Year",
+    "year": "2027",
+    "subtitle": "Very excited to spend new year together with you <3"
+  },
+  "screen3": {
+    "leaveBehindTitle": "Things I want you to leave behind",
+    "leaveBehindSubtitle": "tucked neatly into 2026",
+    "leaveBehind": [
+      "You thinking low of your self and thinking your a burden to me which your not!",
+      "All your sadness, problems, tensions :)",
+      "Bad health mainly ;-;",
+      "Your stupid back pains during meeting 😂",
+      "The toxic friends you met",
+      "All the negative energy around you 🧿"
+    ],
+    "welcomeEyebrow": "A fresh blank page",
+    "welcomeTitle": "Welcome 2027",
+    "welcomeNote": "May this year spare you with all the bad things in this world and be happy and make best memories which remain forever within u ❤️",
+    "welcomeOtter": {
+      "src": "/images/photo-5-whatsapp-image-202.jpg",
+      "alt": "Cute otter welcoming 2027",
+      "crop": {
+        "x": 41,
+        "y": 41,
+        "zoom": 1
+      }
+    }
+  },
+  "screen4": {
+    "photo": {
+      "src": "/images/photo-6-me-and-her-first-d.jpg",
+      "alt": "Our favorite photo together",
+      "crop": {
+        "x": 51,
+        "y": 61,
+        "zoom": 1
+      }
+    },
+    "heading": "Another year, same us",
+    "caption": "Still my favorite seat, my favorite voice, and my favorite story.",
+    "resolutionsTitle": "Our 2027 Resolutions",
+    "resolutionsSubtitle": "little promises on parchment",
+    "resolutions": [
+      "OUR VERY FIRST KISSSSSSSSSS ",
+      "Lots of dates 🥹",
+      "Make eddi eddi reels hehe",
+      "To make you proud of me 😛",
+      "To love you more than this year 💋",
+      "CUDDLESSSSSSS",
+      "HUGGIESSSSSS (not the manipocopants)",
+      "MORE KISSESSSSSS MWAH MWAH 💋💋"
+    ]
+  },
+  "screen5": {
+    "eyebrow": "Open each keepsake",
+    "heading": "Three little things, just for you",
+    "subtitle": "Tap any otter below to peek inside",
+    "nextLabel": "Final Page",
+    "cards": {
+      "happy": {
+        "title": "Things that make me happy",
+        "subtitle": "list & 4 polaroids",
+        "otter": {
+          "src": "otter:happy",
+          "alt": "Happy otter hugging a heart",
+          "crop": {
+            "x": 50,
+            "y": 50,
+            "zoom": 1
+          }
+        }
+      },
+      "wishes": {
+        "title": "12 little wishes for your 12 months",
+        "subtitle": "January to December",
+        "otter": {
+          "src": "otter:wishes",
+          "alt": "Otter holding a glowing wish star",
+          "crop": {
+            "x": 50,
+            "y": 50,
+            "zoom": 1
+          }
+        }
+      },
+      "letter": {
+        "title": "The Sweet Letter",
+        "subtitle": "a note sealed with love",
+        "otter": {
+          "src": "otter:letter",
+          "alt": "Otter holding a wax-sealed letter",
+          "crop": {
+            "x": 50,
+            "y": 50,
+            "zoom": 1
+          }
+        }
+      }
+    },
+    "happyPage": {
+      "title": "Things that make me happy",
+      "subtitle": "little pieces of everyday joy",
+      "items": [
+        "Your giggles and laughs are absolutely fucking cute 😭😭",
+        "Your eyes which never fails to melt my heart 🫠",
+        "The beautiful smile of yours 😚",
+        "The way you smelllll just like lavenderrrr 🤧🤌",
+        "Your soft tiny lips 💋",
+        "You in sarees ufff 🥵🤌",
+        "You without clothes damnn 😍 (ok its a joke, not really 😛)",
+        "Your presence 🛐",
+        "you reactions when i gift u 😚",
+        "Giving you flowers everytime i meet 🥹🌷",
+        "Everything about you makes me happy 😭🫀"
+      ],
+      "polaroids": [
+        {
+          "src": "/images/photo-7-img-1858-m6jqh.jpg",
+          "alt": "Flower bouquet",
+          "caption": "Ice cream dates with u <3",
+          "crop": {
+            "x": 23,
+            "y": 58,
+            "zoom": 1.35
+          }
+        },
+        {
+          "src": "/images/photo-8-img-1990-ycrsq.jpg",
+          "alt": "Picnic blanket",
+          "caption": "Hugging you from the back 🤭",
+          "crop": {
+            "x": 50,
+            "y": 49,
+            "zoom": 1
+          }
+        },
+        {
+          "src": "/images/photo-9-screenshot-2026-08.png",
+          "alt": "Celebration cake",
+          "caption": "Your cute and beautiful face 😭 ",
+          "crop": {
+            "x": 75,
+            "y": 48,
+            "zoom": 1
+          }
+        },
+        {
+          "src": "/images/photo-10-swetha-s-birthday-.png",
+          "alt": "Starry night",
+          "caption": "Drawing you 🥹❤️",
+          "crop": {
+            "x": 62,
+            "y": 0,
+            "zoom": 1.05
+          }
+        }
+      ]
+    },
+    "wishesPage": {
+      "title": "12 little wishes for your 12 months",
+      "subtitle": "tucked into every season of 2027",
+      "months": [
+        {
+          "month": "January",
+          "wish": "you getting lots of chocolates from me every month 😼"
+        },
+        {
+          "month": "February",
+          "wish": "Celebrating valentines together 🤭"
+        },
+        {
+          "month": "March",
+          "wish": "Having a good health to my baby 🥃"
+        },
+        {
+          "month": "April",
+          "wish": "Hoping memories and love of your dad stay forever in your heart. Also wishing you lots of fun, joy and peaceful life <3\n"
+        },
+        {
+          "month": "May",
+          "wish": "A nice sexy date in our anniversary 😏❤️"
+        },
+        {
+          "month": "June",
+          "wish": "To experience best birthday surprise from me 🤭"
+        },
+        {
+          "month": "July",
+          "wish": "To get some motivation towards studies 😂"
+        },
+        {
+          "month": "August",
+          "wish": "Someday to spoil me in return 😌"
+        },
+        {
+          "month": "September",
+          "wish": "have night chats with you, and talk about us alot 🤧"
+        },
+        {
+          "month": "October",
+          "wish": "To celebrate girlfriend's day and boyfriend's day properly 😂😭"
+        },
+        {
+          "month": "November",
+          "wish": "Through this cold winter, our bodies cuddled together to get hot haha\n"
+        },
+        {
+          "month": "December",
+          "wish": "To celebrate all festivals with you and get to be first in wishing you, and also spending another beautiful next year just with you ❤️❤️\n"
+        }
+      ]
+    },
+    "letterPage": {
+      "title": "The Sweet Letter",
+      "keychainLabel": "keep me close • 2027",
+      "keychainPhoto": {
+        "src": "/images/photo-11-screenshot-2026-10.png",
+        "alt": "Keychain keepsake photo",
+        "crop": {
+          "x": 19,
+          "y": 55,
+          "zoom": 1
+        }
+      },
+      "fromLabel": "From",
+      "fromName": "Omkarrr 🙈",
+      "salutation": "To my bangarammm swethuu 😚",
+      "body": "HAPPYYYYY NEWWWW YEARRRRR MY LOVEEEELYYYY FUTURE WIFEEEEEE\n\nThis year being filled with chaos, and thrill, I can't believe we are still together 😭\nThrough all the hardships we have faced especially you, hoping next year's are easier to face (or better, don't happen at all 😂)\n\nI never felt so lucky to spend yet another year with love of my life, excited to go on more fun dates with you, finally have our first kiss this year 💋, creating memories together, have some couple goals and follow them, being able to compliment you all the time. I hope this year will be peaceful, joyful, full of drama (A MUST), and laughter. \n\nI'm glad you stayed with me even all the troubles i've caused for you, and i hope i loved you the way i should. I'm really sorry for hurting you whatsoever be the reason, and I thank you for accepting my infinite appolocheeseeee given when u had an option to leave me. You really are so fucking kind 😭😭😭\n\nAll i wish is you to be happy, to feel loved, fun, and make memories which will become a part of your life. I hope we still stay together like this, with imperfections, because being a perfect couple is boring, we need DRAMA 😂, but seriously, idk what i'll become if it weren't for you babes\n\nI really want to recreate a reel, kissing you on 31st dec 11:50 pm till 1st jan 12:10 am to have the best ending, and the best beginning of the year 🥹.\nI'll be always there for you in ur lows  and highs, in your happiness and cries, (even your horniness 😛). \nLast but not the least,\nI FREAKING LOVEEEE YOUUUU SO MUCCHHHH, AND JUST THINKING ABOUT YOU MAKES ME MISS YOU EVEN MOREEEEE. YOUR JUST A FYN HEERA UK.\nMWAHHHHHHHHHHHH\n\nLOVE YOU XOXO",
+      "stampText": "AIRMAIL • 2027"
+    }
+  },
+  "screen6": {
+    "eyebrow": "Sealed with love",
+    "heading": "Here's to 2027",
+    "message": "",
+    "signature": "— For ever yours <3, Omkarrrrr",
+    "replayText": "Replay from the start",
+    "otter": {
+      "src": "/images/photo-12-whatsapp-image-202.jpg",
+      "alt": "Two cute otters celebrating the new year",
+      "crop": {
+        "x": 86,
+        "y": 52,
+        "zoom": 1
+      }
+    }
+  }
+}
